@@ -10,10 +10,12 @@ Welcome to the SimpleMediaServer wiki!<br><br>
   Issues:
   <li>"Go back" link does not work, because it is still using the test code</li>
   <li>Home directory, filename, and any sub folder name cannot contain space</li>
+  <li>It plays mp4 format only</li>
 </ul>
 
 <ul>
   To-do:
+  <li>Fix bugs</li>
   <li>Increase Security</li>
   <li>Create GUI</li>
   <li>Improve logger</li>
